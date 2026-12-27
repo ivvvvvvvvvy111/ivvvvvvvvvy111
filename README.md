@@ -28,3 +28,4 @@ I like turning unstructured information — policy news, investor posts, market 
 ## Find me
 
 - ✉️ [12310237@mail.sustech.edu.cn](mailto:12310237@mail.sustech.edu.cn)
+- 💬 WeChat: `Nihao-hello_`
