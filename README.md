@@ -7,8 +7,8 @@ I like turning unstructured information — policy news, investor posts, market 
 
 ## What I'm working on
 
-- **Macro policy text → A-share factors** — an LLM pipeline that decomposes Chinese policy news into minimal policy measures and maps them to market-wide, style and sector exposures → [`macro-policy-text-mining-with-ai`](https://github.com/ivvvvvvvvvy111/macro-policy-text-mining-with-ai) · [live demo](https://macro-policy-text-mining-with-ai.vercel.app)
-- **Market-state-aware factor weighting** — attention over a stock's factors, gated by market-state features → [`market-gated-attention-factor-model`](https://github.com/ivvvvvvvvvy111/market-gated-attention-factor-model)
+- **Macro policy text → A-share factors** — an LLM pipeline that decomposes Chinese policy news into minimal policy measures and maps them to market-wide, style and sector exposures → [`macro-policy-text-mining-with-ai`](https://github.com/Chenweihao-quant/macro-policy-text-mining-with-ai) · [live demo](https://macro-policy-text-mining-with-ai.vercel.app)
+- **Market-state-aware factor weighting** — attention over a stock's factors, gated by market-state features → [`market-gated-attention-factor-model`](https://github.com/Chenweihao-quant/market-gated-attention-factor-model)
 - **LLM agents that negotiate** — repeated natural-language bargaining, and the equilibria it converges to
 
 ## A few things about me
@@ -21,11 +21,11 @@ I like turning unstructured information — policy news, investor posts, market 
 
 | Project | What it does |
 |---|---|
-| [`macro-policy-text-mining-with-ai`](https://github.com/ivvvvvvvvvy111/macro-policy-text-mining-with-ai) | LLM pipeline turning Chinese policy news into daily A-share macro-policy text factors · [demo](https://macro-policy-text-mining-with-ai.vercel.app) |
-| [`xueqiu-llm-sentiment-factor`](https://github.com/ivvvvvvvvvy111/xueqiu-llm-sentiment-factor) | Six LLM-scored sentiment factors from Xueqiu stock comments — weekly panel, IC tests, rolling ML synthesis, costed long-only backtest |
-| [`market-gated-attention-factor-model`](https://github.com/ivvvvvvvvvy111/market-gated-attention-factor-model) | PyTorch prototype: market-state features gate a stock's factor attention over time (GRU + attention gates) |
-| [`spendary-cwh`](https://github.com/ivvvvvvvvvy111/spendary-cwh) | A mobile-first spending diary — every expense becomes a dot: size = amount, color = category |
-| [`Econometrics---SUSTech---Financial-Mathematics`](https://github.com/ivvvvvvvvvy111/Econometrics---SUSTech---Financial-Mathematics) | Econometrics course materials: regression notebook and datasets |
+| [`macro-policy-text-mining-with-ai`](https://github.com/Chenweihao-quant/macro-policy-text-mining-with-ai) | LLM pipeline turning Chinese policy news into daily A-share macro-policy text factors · [demo](https://macro-policy-text-mining-with-ai.vercel.app) |
+| [`xueqiu-llm-sentiment-factor`](https://github.com/Chenweihao-quant/xueqiu-llm-sentiment-factor) | Six LLM-scored sentiment factors from Xueqiu stock comments — weekly panel, IC tests, rolling ML synthesis, costed long-only backtest |
+| [`market-gated-attention-factor-model`](https://github.com/Chenweihao-quant/market-gated-attention-factor-model) | PyTorch prototype: market-state features gate a stock's factor attention over time (GRU + attention gates) |
+| [`spendary-cwh`](https://github.com/Chenweihao-quant/spendary-cwh) | A mobile-first spending diary — every expense becomes a dot: size = amount, color = category |
+| [`Econometrics---SUSTech---Financial-Mathematics`](https://github.com/Chenweihao-quant/Econometrics---SUSTech---Financial-Mathematics) | Econometrics course materials: regression notebook and datasets |
 
 ## Find me
 
